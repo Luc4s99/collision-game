@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collision</title>
+    <link rel="icon" type="image/x-icon" href="./icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div style="text-align: center;">
+        <div style="width: 700px; display: inline-block;">
+            <div style="float: left;">
+                <p>Tempo: </p>
+            </div>
+            
+            <div style="float: left;">
+                <p id="timer"></p>
+            </div>
+
+            <div style="float: right; padding-top: 17px;">
+                <button onclick="restartGame()">Reiniciar</button>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center;">
+        <canvas id="canvas" class="game-screen">
+        </canvas>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>

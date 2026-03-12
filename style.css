@@ -1,0 +1,16 @@
+body {
+
+    font-size: large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.game-screen {
+
+    border: solid;
+    margin: auto;
+}
+
+.game-screen:hover {
+
+    cursor: url('./pointer-ball.png') 11 11, auto;
+}
